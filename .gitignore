@@ -1,0 +1,15 @@
+# local settings and participant codes - never commit
+local/
+# data, images and outputs
+*.nii
+*.nii.gz
+*.mat
+*.xlsx
+*.csv
+*.png
+*.pdf
+error_log.txt
+progress_log.txt
+# system files
+.DS_Store
+__pycache__/

@@ -60,6 +60,6 @@ The cytoarchitectonic assignment of the main cluster was done in the GUI of the 
 ## Notes
 
 - The first-level scripts were originally written by Christian Kaufmann and adapted by Simon Kirsch
-  and Muyu Lin; they were further modified for this thesis.
+  and Muyu Lin; they were further modified for this thesis (the response regressor had overwritten the angry condition; four regressors with updated contrast weights).
 - Parts of the code were written with the assistance of an AI tool (Claude, Anthropic); all scripts
   were run and checked by the author.
